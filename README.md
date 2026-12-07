@@ -1,34 +1,20 @@
-<h1>Hi there🙋🏻‍♂️</h1>
+### Hi there, I'm Agustín Ceriati 👋
 
-<p>My name is @agusceriati, I'm 23 years old and I am a Data Analysis student. I am preparing myself to face new challenges!.
-</p> 
+**Business Consultant** based in Buenos Aires, Argentina. I help organizations turn operational complexity into structured data models, clear KPIs, and actionable insights.
 
-<h2>👀 About me: </h2>
-    
-   <li>✅ I am characterized for being someone organized, responsible, disciplined, and persistent. I always strive to achieve my goals, adapting to the inevitable changes in our environment.</li>  
-   <li>👥 I enjoy working in environments where the focus is on people, where there is a desire to develop individuals and provide them with the tools to grow both professionally and personally. I take pleasure in helping others and working in teams. I also believe that communication is the key to success in any organization or team. I enjoy setting myself constant challenges where I am pushed out of my comfort zone and can overcome my own limits. Personally, I believe that attitude is the most important thing when facing any challenge, whether it is in the workplace or in personal life. That's why one should always approach them with the right attitude.
-   </li>  
+#### 👀 About me
+- 💼 Currently working as a **Business Consultant**, bridging business requirements, stakeholder communication, and analytical solutions.
+- 🤝 I thrive in people-centered, collaborative environments where clear communication, discipline, and adaptability drive real impact.
+- 🚀 Focused on combining business strategy with **Data Warehousing**, **PMO Analytics**, and **Business Intelligence**.
 
-     
-<h2>💻 Technologies I am familiar with: </h2>
-  <li>HTML5</li>
-   <li>CSS3</li>
-   <li>JavaScript</li>
-   <li>Python</li>
-   <li>GIT</li>
-   <li>GITHUB</li>
-   <li>FIGMA</li>
+#### 📊 Featured Projects
+- **[Retail Sales Data Warehouse](https://github.com/agusceriati/retail-sales-data-warehouse)** — Analytical data warehouse designed to centralize retail sales data and support business reporting. *(Tech: [completar, ej. SQL, Python, BigQuery/PostgreSQL])*
+- **[PMO Insight Dashboard](https://github.com/agusceriati/pmo-insight-dashboard)** — Executive dashboard built to monitor project portfolio health, timelines, and key PMO metrics. *(Tech: [completar, ej. Power BI, Python, SQL])*
 
-<h2>🌱 Currently learning: </h2>
-    
-   <li> - Improving my skills with JavaScript and Python as self-taught.</li>  
+#### 💻 Core Skills & Technologies
+- **Data & Analytics:** Python, [SQL / herramienta de DW / herramienta de BI]
+- **Business & Consulting:** Stakeholder Management, Requirements Gathering, Process Analysis, KPI & PMO Reporting
+- **Web & Collaboration:** Git, GitHub, HTML5, CSS3, JavaScript, Figma
 
-
-  
-
-<h2>🎯Goals:</h2>
-   <li>My personal goal is to keep learning and improving my skills as a Developer. I want to gain more knowledge and experience in this amazing world of technology.</li>
-     
-
-
-   
+#### 📫 Connect with me
+- **LinkedIn:** [linkedin.com/in/agustin-ceriati](https://www.linkedin.com/in/agustin-ceriati/)
