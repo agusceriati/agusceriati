@@ -1,20 +1,20 @@
-### Hi there, I'm Agustín Ceriati 👋
+### ¡Hola! Soy Agustín Ceriati 👋
 
-**Business Consultant** based in Buenos Aires, Argentina. I help organizations turn operational complexity into structured data models, clear KPIs, and actionable insights.
+**Business Consultant** radicado en Buenos Aires, Argentina. Ayudo a transformar la complejidad operativa en modelos de datos estructurados, KPIs claros e insights accionables para la toma de decisiones.
 
-#### 👀 About me
-- 💼 Currently working as a **Business Consultant**, bridging business requirements, stakeholder communication, and analytical solutions.
-- 🤝 I thrive in people-centered, collaborative environments where clear communication, discipline, and adaptability drive real impact.
-- 🚀 Focused on combining business strategy with **Data Warehousing**, **PMO Analytics**, and **Business Intelligence**.
+#### 👀 Sobre mí
+- 💼 Actualmente trabajo como **Business Consultant**, conectando necesidades de negocio, comunicación con *stakeholders* y soluciones analíticas.
+- 🤝 Disfruto trabajar en entornos centrados en las personas, donde la comunicación clara, la disciplina y la adaptabilidad impulsan resultados reales.
+- 🚀 Enfocado en combinar estrategia de negocio con **Data Warehousing**, **analítica PMO** y **Business Intelligence**.
 
-#### 📊 Featured Projects
-- **[Retail Sales Data Warehouse](https://github.com/agusceriati/retail-sales-data-warehouse)** — Analytical data warehouse designed to centralize retail sales data and support business reporting. *(Tech: [completar, ej. SQL, Python, BigQuery/PostgreSQL])*
-- **[PMO Insight Dashboard](https://github.com/agusceriati/pmo-insight-dashboard)** — Executive dashboard built to monitor project portfolio health, timelines, and key PMO metrics. *(Tech: [completar, ej. Power BI, Python, SQL])*
+#### 📊 Proyectos destacados
+- **[Retail Sales Data Warehouse](https://github.com/agusceriati/retail-sales-data-warehouse)** — Modelo de datos analítico diseñado para centralizar información de ventas *retail* y facilitar el *reporting* de negocio.
+- **[PMO Insight Dashboard](https://github.com/agusceriati/pmo-insight-dashboard)** — Tablero ejecutivo orientado al seguimiento de portafolios de proyectos, plazos y métricas clave de gestión (PMO).
 
-#### 💻 Core Skills & Technologies
-- **Data & Analytics:** Python, [SQL / herramienta de DW / herramienta de BI]
-- **Business & Consulting:** Stakeholder Management, Requirements Gathering, Process Analysis, KPI & PMO Reporting
-- **Web & Collaboration:** Git, GitHub, HTML5, CSS3, JavaScript, Figma
+#### 💻 Habilidades y tecnologías
+- **Datos y Analítica:** Python, modelado de datos, diseño de KPIs y *reporting*
+- **Negocio y Consultoría:** Relevamiento de requerimientos, gestión de *stakeholders*, análisis de procesos y seguimiento PMO
+- **Desarrollo y Control de Versiones:** Git, GitHub, HTML5, CSS3, JavaScript, Figma
 
-#### 📫 Connect with me
+#### 📫 Contacto
 - **LinkedIn:** [linkedin.com/in/agustin-ceriati](https://www.linkedin.com/in/agustin-ceriati/)
